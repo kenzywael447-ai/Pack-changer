@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 17)
 include(FetchContent)
 FetchContent_Declare(dobby
   GIT_REPOSITORY https://github.com/jmpews/Dobby.git
-  GIT_TAG master)
+    GIT_TAG 5dfc854)
 set(DOBBY_DEBUG OFF CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(dobby)
 
